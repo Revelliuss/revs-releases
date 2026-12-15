@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-15T10:00:35",
+  "updated_at": "2026-12-15T10:01:46",
   "hub": {
     "id": "revs_hub",
     "name": "Revs Hub",
@@ -41,7 +41,7 @@
       "name": "Revs Novel Studio",
       "tagline": "Web Novel Kütüphanesi, AI Çeviri Laboratuvarı & Çevrimdışı Okuma",
       "tagline_en": "Web Novel Library, AI Translation Lab & Offline Reader",
-      "version": "0.9.0",
+      "version": "0.9.1",
       "icon": "novel",
       "accent": "#06B6D4",
       "setup_filename": "Revs_Novel_Studio_Setup.exe",
@@ -51,11 +51,11 @@
       "default_library_dir": "C:\\Revs_Library\\Novels",
       "exe_name": "Revs_Novel_Studio.exe",
       "requires_shared_bin": false,
-      "download_url": "https://github.com/Revelliuss/revs-releases/releases/download/novel-v0.9.0/Revs_Novel_Studio_Setup.exe",
-      "sha256": "a204c4f750236e71a3d02c5d20a8e7a0a51364fb216b7ffaa7baf9e43527629f",
-      "size_bytes": 30494168,
-      "notes": "Revs Studio ilk resmi dagitim: TR/EN dil destegi, evrensel Hub, garantili AAC sesli medya indirme, serbest hedefli edebi novel ceviri ve 4 kanalli oyun klipper",
-      "notes_en": "Revs Studio initial official release: TR/EN i18n, universal Hub, guaranteed AAC audio downloads, multi-language literary novel translation, and 4-track game clipper"
+      "download_url": "https://github.com/Revelliuss/revs-releases/releases/download/novel-v0.9.1/Revs_Novel_Studio_Setup.exe",
+      "sha256": "8f88da76415b7295326538df1020962c24b5829b83503985145d1610807e827b",
+      "size_bytes": 30493056,
+      "notes": "v0.9.1 surum guncelleme testi",
+      "notes_en": "v0.9.1 release update test"
     },
     {
       "id": "revs_clipper_studio",
