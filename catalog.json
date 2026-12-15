@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-15T14:13:41",
+  "updated_at": "2026-12-15T21:58:21",
   "hub": {
     "id": "revs_hub",
     "name": "Revs Hub",
@@ -18,9 +18,10 @@
     {
       "id": "revs_media_studio",
       "name": "Revs Media Studio",
+      "letter": "R",
       "tagline": "Video, Müzik, Dizi İndirici, Medya Oynatıcı & OBS Overlay",
       "tagline_en": "Video, Music & Series Downloader, Media Player & OBS Overlay",
-      "version": "5.0.1",
+      "version": "5.0.2",
       "icon": "media",
       "accent": "#A855F7",
       "setup_filename": "Revs_Media_Studio_Setup.exe",
@@ -30,11 +31,11 @@
       "default_library_dir": "C:\\Revs_Library\\Media",
       "exe_name": "Revs_Media_Studio.exe",
       "requires_shared_bin": true,
-      "download_url": "https://github.com/Revelliuss/revs-releases/releases/download/media-v5.0.1/Revs_Media_Studio_Setup.exe",
-      "sha256": "9cf7b0145b11d7953917ab48d399cbdf03e5a3bba6d285d9de364ad2963e53e2",
-      "size_bytes": 35944499,
-      "notes": "v5.0.1 surum guncelleme testi",
-      "notes_en": "v5.0.1 release update test"
+      "download_url": "https://github.com/Revelliuss/revs-releases/releases/download/media-v5.0.2/Revs_Media_Studio_Setup.exe",
+      "sha256": "9d8f4af4a6dc02870c3ffa6cf60c9e47a9828327ed3d337c16bd7c8faef6da1f",
+      "size_bytes": 38372451,
+      "notes": "Kapanista arka planda takili kalma ve WebView2 zombi surec sorunu giderildi",
+      "notes_en": "Fixed background zombie process and WebView2 respawn issue on app exit"
     },
     {
       "id": "revs_novel_studio",
