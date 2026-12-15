@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-15T10:02:49",
+  "updated_at": "2026-12-15T10:03:24",
   "hub": {
     "id": "revs_hub",
     "name": "Revs Hub",
     "tagline": "Revs Studio Ekosistem Yöneticisi",
     "tagline_en": "Revs Studio Ecosystem Manager",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "setup_filename": "Revs_Hub_Setup.exe",
-    "download_url": "https://github.com/Revelliuss/revs-releases/releases/download/hub-v1.0.0/Revs_Hub_Setup.exe",
-    "sha256": "87b5b14449d410175880291d84f6a7634ecb0ea843fcd2ab331bb28f6fa38dd2",
-    "size_bytes": 13922344,
-    "notes": "Revs Studio ilk resmi dagitim: TR/EN dil destegi, evrensel Hub, garantili AAC sesli medya indirme, serbest hedefli edebi novel ceviri ve 4 kanalli oyun klipper",
-    "notes_en": "Revs Studio initial official release: TR/EN i18n, universal Hub, guaranteed AAC audio downloads, multi-language literary novel translation, and 4-track game clipper"
+    "download_url": "https://github.com/Revelliuss/revs-releases/releases/download/hub-v1.0.1/Revs_Hub_Setup.exe",
+    "sha256": "9b4ff6aba6db6fc3674b0c55e3e32709265f4ca59a5393c2a153be10683391a6",
+    "size_bytes": 13922272,
+    "notes": "v1.0.1 surum guncelleme testi",
+    "notes_en": "v1.0.1 release update test"
   },
   "apps": [
     {
