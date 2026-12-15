@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-15T10:01:46",
+  "updated_at": "2026-12-15T10:02:49",
   "hub": {
     "id": "revs_hub",
     "name": "Revs Hub",
@@ -62,7 +62,7 @@
       "name": "Revs Clipper Studio",
       "tagline": "0 FPS Kayıplı Oyun Klipper, 4:3 Stretched & Çok Kanallı Ses Mikseri",
       "tagline_en": "Zero-FPS-Loss Game Clipper, 4:3 Stretched & Multi-Track Audio Mixer",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "icon": "clipper",
       "accent": "#10B981",
       "setup_filename": "Revs_Clipper_Studio_Setup.exe",
@@ -72,11 +72,11 @@
       "default_library_dir": "C:\\Revs_Library\\Clips",
       "exe_name": "Revs_Clipper_Studio.exe",
       "requires_shared_bin": true,
-      "download_url": "https://github.com/Revelliuss/revs-releases/releases/download/clipper-v1.0.0/Revs_Clipper_Studio_Setup.exe",
-      "sha256": "fd261281949bad08f7ce9118379fe21112e3365f2bd5d199f528bd0f54fe5453",
-      "size_bytes": 70612414,
-      "notes": "Revs Studio ilk resmi dagitim: TR/EN dil destegi, evrensel Hub, garantili AAC sesli medya indirme, serbest hedefli edebi novel ceviri ve 4 kanalli oyun klipper",
-      "notes_en": "Revs Studio initial official release: TR/EN i18n, universal Hub, guaranteed AAC audio downloads, multi-language literary novel translation, and 4-track game clipper"
+      "download_url": "https://github.com/Revelliuss/revs-releases/releases/download/clipper-v1.0.1/Revs_Clipper_Studio_Setup.exe",
+      "sha256": "22c8c16e59813ca1edd1857f5b3dea5bea00c4bd971ecf8309611675ec937e08",
+      "size_bytes": 70611869,
+      "notes": "v1.0.1 surum guncelleme testi",
+      "notes_en": "v1.0.1 release update test"
     }
   ]
 }
