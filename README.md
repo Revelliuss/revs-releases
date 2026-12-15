@@ -14,7 +14,7 @@
 
 ## Quick Start / Hızlı Kurulum
 
-1. Download and install **[Revs Hub](https://github.com/Revelliuss/revs-releases/releases?q=hub-)** (`Revs_Hub_Setup.exe`).
+1. Download and install **[Revs Hub](https://github.com/Revelliuss/revshub/releases/latest/download/Revs_Hub_Setup.exe)** (`Revs_Hub_Setup.exe`).
 2. Open **Revs Hub** to install, launch, and auto-update all studio apps with SHA-256 verification.
 
 *(Windows SmartScreen notice: Installers are unsigned indie builds. On first download, click **More info → Run anyway** / **Ek bilgi → Yine de çalıştır**, or review and build directly from source below.)*
@@ -29,6 +29,7 @@
 | **Revs Media Studio** | [`revsmedia`](https://github.com/Revelliuss/revsmedia) | Media downloader with guaranteed AAC audio compatibility, converter & player. | Uyumlu AAC ses garantili medya indirici, dönüştürücü ve oynatıcı. |
 | **Revs Novel Studio** | [`revsnovel`](https://github.com/Revelliuss/revsnovel) | Web novel reader with multi-language literary AI translation & glossary isolation. | Çok dilli edebi yapay zeka çevirisi ve izole sözlük destekli web novel okuyucu. |
 | **Revs Clipper Studio** | [`revsclipper`](https://github.com/Revelliuss/revsclipper) | Low-overhead game clipper, 4:3 stretched support & multi-track audio mixer. | Düşük yükle oyun klipper, 4:3 stretched desteği ve çok kanallı ses mikseri. |
+| **Revs Vault Studio** | [`revsvault`](https://github.com/Revelliuss/revsvault) | Offline Argon2id + AES-256-GCM password & 2FA vault with Win+V private clipboard. | Çevrimdışı Argon2id + AES-256-GCM şifre & 2FA kasası ve Win+V gizli pano. |
 
 ---
 
