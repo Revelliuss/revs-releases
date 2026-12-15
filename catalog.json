@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-16T00:23:58",
+  "updated_at": "2026-12-16T00:41:20",
   "hub": {
     "id": "revs_hub",
     "name": "Revs Hub",
@@ -21,7 +21,7 @@
       "letter": "R",
       "tagline": "Video, Müzik, Dizi İndirici, Medya Oynatıcı & OBS Overlay",
       "tagline_en": "Video, Music & Series Downloader, Media Player & OBS Overlay",
-      "version": "5.0.2",
+      "version": "5.0.3",
       "icon": "media",
       "accent": "#A855F7",
       "setup_filename": "Revs_Media_Studio_Setup.exe",
@@ -31,9 +31,9 @@
       "default_library_dir": "C:\\Revs_Library\\Media",
       "exe_name": "Revs_Media_Studio.exe",
       "requires_shared_bin": true,
-      "download_url": "https://github.com/Revelliuss/revs-releases/releases/download/media-v5.0.2/Revs_Media_Studio_Setup.exe",
-      "sha256": "6cb6aefe337526c8427a13c5962973de7b69c6d7e5ca7660ebb8f170e3a671af",
-      "size_bytes": 38377043,
+      "download_url": "https://github.com/Revelliuss/revs-releases/releases/download/media-v5.0.3/Revs_Media_Studio_Setup.exe",
+      "sha256": "c5cafb9937b3efe1b599ec03462ee9e436307dc029f3c4c9f54feec22058fc91",
+      "size_bytes": 38374660,
       "notes": "Canli dinleme onarildi ve tam medya dogrulamasi yapildi",
       "notes_en": "Fixed live audio streaming and verified full media playback/download suite"
     },
