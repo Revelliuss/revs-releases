@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-16T00:41:20",
+  "updated_at": "2026-12-16T00:48:43",
   "hub": {
     "id": "revs_hub",
     "name": "Revs Hub",
@@ -85,7 +85,7 @@
       "letter": "S",
       "tagline": "Argon2id + AES-256-GCM şifreli, çevrimdışı kişisel şifre ve 2FA kasası.",
       "tagline_en": "Argon2id + AES-256-GCM encrypted offline personal password & 2FA vault.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "icon": "vault",
       "accent": "#F59E0B",
       "setup_filename": "Revs_Vault_Studio_Setup.exe",
@@ -95,11 +95,11 @@
       "default_library_dir": "C:\\ProgramData\\Revs\\VaultStudio",
       "exe_name": "Revs_Vault_Studio.exe",
       "requires_shared_bin": false,
-      "download_url": "https://github.com/Revelliuss/revs-releases/releases/download/vault-v1.0.1/Revs_Vault_Studio_Setup.exe",
-      "sha256": "b05d5a3adf77ce5ca2dd3c46a56f2adb3c29ff66bc5320db7883a8f8ab0a03f0",
-      "size_bytes": 19584159,
-      "notes": "S uygulama ikonu R-E-V ekosistemiyle birebir esitlendi",
-      "notes_en": "Aligned the S app icon identically with the R-E-V ecosystem style",
+      "download_url": "https://github.com/Revelliuss/revs-releases/releases/download/vault-v1.1.0/Revs_Vault_Studio_Setup.exe",
+      "sha256": "4ec8f5b4fd8c8fca139b13b585b4b71fe1def1562a84e2482dadd2390e35780d",
+      "size_bytes": 19620397,
+      "notes": "Zarf sifreleme (RVLT2), Kurtarma Anahtari, Acil Durum Karti, USB kurtarma dosyasi (.rkey) ve sifre ipucu eklendi",
+      "notes_en": "Added RVLT2 envelope encryption, Recovery Key, Printable Emergency Kit, USB recovery file (.rkey), and password hint",
       "manifest_path": "C:\\ProgramData\\Revs\\VaultStudio\\app_manifest.json"
     }
   ]
