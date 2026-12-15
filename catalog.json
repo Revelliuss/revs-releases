@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-15T10:03:24",
+  "updated_at": "2026-12-15T13:45:37",
   "hub": {
     "id": "revs_hub",
     "name": "Revs Hub",
@@ -77,6 +77,29 @@
       "size_bytes": 70611869,
       "notes": "v1.0.1 surum guncelleme testi",
       "notes_en": "v1.0.1 release update test"
+    },
+    {
+      "id": "revs_vault_studio",
+      "name": "Revs Vault Studio",
+      "letter": "S",
+      "tagline": "Argon2id + AES-256-GCM şifreli, çevrimdışı kişisel şifre ve 2FA kasası.",
+      "tagline_en": "Argon2id + AES-256-GCM encrypted offline personal password & 2FA vault.",
+      "version": "1.0.0",
+      "icon": "vault",
+      "accent": "#F59E0B",
+      "setup_filename": "Revs_Vault_Studio_Setup.exe",
+      "app_id_guid": "{7D4E9A11-3C82-4B5F-A610-2E8C4F91D503}",
+      "default_install_dir": "C:\\Program Files\\Revs\\Revs_Vault_Studio",
+      "default_data_dir": "C:\\ProgramData\\Revs\\VaultStudio",
+      "default_library_dir": "C:\\ProgramData\\Revs\\VaultStudio",
+      "exe_name": "Revs_Vault_Studio.exe",
+      "requires_shared_bin": false,
+      "download_url": "https://github.com/Revelliuss/revs-releases/releases/download/vault-v1.0.0/Revs_Vault_Studio_Setup.exe",
+      "sha256": "5db3bba477021ef363e51c12335389e2b5ab5fd9c2e5c4d690eb6f202c7f55ea",
+      "size_bytes": 19617534,
+      "notes": "Revs Vault Studio ilk resmi surum: Argon2id + AES-256-GCM sifreleme, ozel kasa yolu, Win+V gizli pano ve canli 2FA (TOTP)",
+      "notes_en": "Revs Vault Studio initial release: Argon2id + AES-256-GCM encryption, custom vault path, Win+V private clipboard & live 2FA (TOTP)",
+      "manifest_path": "C:\\ProgramData\\Revs\\VaultStudio\\app_manifest.json"
     }
   ]
 }
