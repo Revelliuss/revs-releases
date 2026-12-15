@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-15T21:58:21",
+  "updated_at": "2026-12-16T00:23:58",
   "hub": {
     "id": "revs_hub",
     "name": "Revs Hub",
@@ -32,10 +32,10 @@
       "exe_name": "Revs_Media_Studio.exe",
       "requires_shared_bin": true,
       "download_url": "https://github.com/Revelliuss/revs-releases/releases/download/media-v5.0.2/Revs_Media_Studio_Setup.exe",
-      "sha256": "9d8f4af4a6dc02870c3ffa6cf60c9e47a9828327ed3d337c16bd7c8faef6da1f",
-      "size_bytes": 38372451,
-      "notes": "Kapanista arka planda takili kalma ve WebView2 zombi surec sorunu giderildi",
-      "notes_en": "Fixed background zombie process and WebView2 respawn issue on app exit"
+      "sha256": "6cb6aefe337526c8427a13c5962973de7b69c6d7e5ca7660ebb8f170e3a671af",
+      "size_bytes": 38377043,
+      "notes": "Canli dinleme onarildi ve tam medya dogrulamasi yapildi",
+      "notes_en": "Fixed live audio streaming and verified full media playback/download suite"
     },
     {
       "id": "revs_novel_studio",
