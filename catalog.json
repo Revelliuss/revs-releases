@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-19T15:48:24",
+  "updated_at": "2026-12-19T17:57:26",
   "hub": {
     "id": "revs_hub",
     "name": "Revs Hub",
@@ -21,7 +21,7 @@
       "letter": "R",
       "tagline": "Video, Müzik, Dizi İndirici, Medya Oynatıcı & OBS Overlay",
       "tagline_en": "Video, Music & Series Downloader, Media Player & OBS Overlay",
-      "version": "5.2.0",
+      "version": "5.2.1",
       "icon": "media",
       "accent": "#A855F7",
       "setup_filename": "Revs_Media_Studio_Setup.exe",
@@ -31,11 +31,11 @@
       "default_library_dir": "C:\\Revs_Library\\Media",
       "exe_name": "Revs_Media_Studio.exe",
       "requires_shared_bin": true,
-      "download_url": "https://github.com/Revelliuss/revs-releases/releases/download/media-v5.2.0/Revs_Media_Studio_Setup.exe",
-      "sha256": "29eb1b8ff293563ee32815c2d8238b745eae0e07c0140d50ba17cc7af144ecc9",
-      "size_bytes": 38415540,
-      "notes": "Toplu listeye ekleme, global tekil sarki odakli kesfet akisi, duzeltilmis kart tasarimi ve mini/ana oynatici otomatik muzik kontrolu eklendi",
-      "notes_en": "Added bulk playlist add, global standalone-track music discovery, fixed card layout, and synced auto-play toggles in main & mini players"
+      "download_url": "https://github.com/Revelliuss/revs-releases/releases/download/media-v5.2.1/Revs_Media_Studio_Setup.exe",
+      "sha256": "c771258b210e734a47b55c92b45b4dacc7149995af6ac6eeff8d010b04ef00bf",
+      "size_bytes": 38423223,
+      "notes": "Canli dinleme zaman asimi/8sn TTFB darbogazi, kodek uyumlulugu ve canli izlemede sessiz video sorunu kokten giderildi",
+      "notes_en": "Fixed live audio timeout/8s TTFB bottleneck, strict WebView2 codec handling with FFmpeg fallback, and dual-stream silent video race condition"
     },
     {
       "id": "revs_novel_studio",
