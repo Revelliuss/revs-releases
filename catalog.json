@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-23T00:39:42",
+  "updated_at": "2026-12-23T01:20:34",
   "hub": {
     "id": "revs_hub",
     "name": "Revs Hub",
@@ -43,7 +43,7 @@
       "letter": "E",
       "tagline": "Web Novel Kütüphanesi, AI Çeviri Laboratuvarı & Çevrimdışı Okuma",
       "tagline_en": "Web Novel Library, AI Translation Lab & Offline Reader",
-      "version": "0.9.2",
+      "version": "0.9.3",
       "icon": "novel",
       "accent": "#06B6D4",
       "setup_filename": "Revs_Novel_Studio_Setup.exe",
@@ -53,11 +53,11 @@
       "default_library_dir": "C:\\Revs_Library\\Novels",
       "exe_name": "Revs_Novel_Studio.exe",
       "requires_shared_bin": false,
-      "download_url": "https://github.com/Revelliuss/revs-releases/releases/download/novel-v0.9.2/Revs_Novel_Studio_Setup.exe",
-      "sha256": "6504051956c972745e8630509ccb20886f3bd5591fa1c53174c494d79a180fe8",
-      "size_bytes": 33014747,
-      "notes": "Moduler 3 katmanli kaziyici motoru: AO3 (/navigate + tek istek toplu indirme), Royal Road, Scribble Hub, FreeWebNovel cok sayfali AJAX ToC (1432+ bolum), Madara/WordPress, XenForo ve Akilli Genel Kaziyici v2",
-      "notes_en": "Modular 3-layer scraper engine: AO3 (/navigate + single-request batch fetch), Royal Road, Scribble Hub, FreeWebNovel multi-page AJAX ToC, Madara/WordPress, XenForo, and Smart Generic Scraper v2"
+      "download_url": "https://github.com/Revelliuss/revs-releases/releases/download/novel-v0.9.3/Revs_Novel_Studio_Setup.exe",
+      "sha256": "4d08c3aaa87c8ade3d4ae5ede8340c1be512d7da1f44297eac4e5b2124ffb9af",
+      "size_bytes": 33836623,
+      "notes": "Cift yonlu, artimli (delta) ve 30'arlik paketli LAN mobil esleme sunucusu ile cevrimdisi QR eslesme paneli eklendi",
+      "notes_en": "Added bidirectional delta & 30-chapter batch LAN mobile sync server with offline QR pairing panel"
     },
     {
       "id": "revs_clipper_studio",
