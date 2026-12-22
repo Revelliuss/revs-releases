@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-23T01:20:34",
+  "updated_at": "2026-12-23T01:25:25",
   "hub": {
     "id": "revs_hub",
     "name": "Revs Hub",
@@ -54,8 +54,8 @@
       "exe_name": "Revs_Novel_Studio.exe",
       "requires_shared_bin": false,
       "download_url": "https://github.com/Revelliuss/revs-releases/releases/download/novel-v0.9.3/Revs_Novel_Studio_Setup.exe",
-      "sha256": "4d08c3aaa87c8ade3d4ae5ede8340c1be512d7da1f44297eac4e5b2124ffb9af",
-      "size_bytes": 33836623,
+      "sha256": "c8bf934cb8c1139cb04531a0f36727f6cd2c17f17f3cbc1d2582569159059622",
+      "size_bytes": 33835629,
       "notes": "Cift yonlu, artimli (delta) ve 30'arlik paketli LAN mobil esleme sunucusu ile cevrimdisi QR eslesme paneli eklendi",
       "notes_en": "Added bidirectional delta & 30-chapter batch LAN mobile sync server with offline QR pairing panel"
     },
